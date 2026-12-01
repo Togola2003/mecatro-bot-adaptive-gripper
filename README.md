@@ -10,6 +10,8 @@
 
 ![Le bras MECATRO-BOT et son boîtier de commande](assets/mecatro-bras-reel.webp)
 
+**Fiche détaillée sur mon portfolio :** [togola-portfolio.vercel.app](https://togola-portfolio.vercel.app/fr/projects/bras-robotique-prehenseur-adaptatif)
+
 ## En bref
 
 | | |
